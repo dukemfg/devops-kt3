@@ -21,7 +21,7 @@ afterAll(async () => {
   });
 });
 
-test("GET / returns KT3 App", async () => {
+test("GET / returns Wrong App", async () => {
   const response = await fetch(`${baseUrl}/`);
   const body = await response.text();
   expect(response.status).toBe(200);

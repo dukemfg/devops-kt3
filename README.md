@@ -126,3 +126,4 @@ git push -u origin feature/broken-test
 - `build-and-push` зависит от `test` через `needs: test`.
 - Публикация выполняется только при `push` в `main`.
 - PostgreSQL 16 запускается как сервисный контейнер job `test`; health check ждёт готовности базы, а тест проверяет TCP-доступность адреса из `DATABASE_URL`.
+Feature KT3 implementation
