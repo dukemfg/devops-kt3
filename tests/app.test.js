@@ -25,7 +25,7 @@ test("GET / returns Wrong App", async () => {
   const response = await fetch(`${baseUrl}/`);
   const body = await response.text();
   expect(response.status).toBe(200);
-  expect(body).toBe("KT3 App");
+  expect(body).toBe("Wrong App");
 });
 
 test("GET /health returns status ok JSON", async () => {
