@@ -1,0 +1,12 @@
+{
+  "name": "devops-kt3",
+  "version": "1.0.0",
+  "description": "KT3 Node.js app with Jest, ESLint, Docker and GitHub Actions CI/CD",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "npx --yes jest@29.7.0 --runInBand",
+    "lint": "npx --yes eslint@9.17.0 ."
+  },
+  "engines": { "node": ">=20" }
+}
